@@ -1,0 +1,220 @@
+{
+  "traderSwaps": [
+    {
+      "signature": "4Q7esjRq3YoQp8jqeB5WSe4T3qY57z5ww4ZNwZfba3Eu7KsXYHoSh9nGBCgnzn9eT9rxE77wxVM5mi2mhSRZNzsf",
+      "explorer": "https://explorer.solana.com/tx/4Q7esjRq3YoQp8jqeB5WSe4T3qY57z5ww4ZNwZfba3Eu7KsXYHoSh9nGBCgnzn9eT9rxE77wxVM5mi2mhSRZNzsf?cluster=devnet",
+      "trader": "EAgnDMT9r5TUP6G1M4jRFxf81cuwpnBF9J47ctfYJprF",
+      "direction": "a-to-b",
+      "input": "100000000",
+      "minimum": "98697305",
+      "before": {
+        "a": "499223398",
+        "b": "498776618"
+      },
+      "after": {
+        "a": "399223398",
+        "b": "598470866"
+      }
+    },
+    {
+      "signature": "4VbAtayuDGrMSW6GAPvXfiZnLVAr1TVDTZN7PAFrPgJ5TNxYubxztGHhZJWdykFbcYjVGRjLvV2v37Jzg84JrDVh",
+      "explorer": "https://explorer.solana.com/tx/4VbAtayuDGrMSW6GAPvXfiZnLVAr1TVDTZN7PAFrPgJ5TNxYubxztGHhZJWdykFbcYjVGRjLvV2v37Jzg84JrDVh?cluster=devnet",
+      "trader": "EAgnDMT9r5TUP6G1M4jRFxf81cuwpnBF9J47ctfYJprF",
+      "direction": "b-to-a",
+      "input": "100000000",
+      "minimum": "98807698",
+      "before": {
+        "a": "399223398",
+        "b": "598470866"
+      },
+      "after": {
+        "a": "499029154",
+        "b": "498470866"
+      }
+    },
+    {
+      "signature": "5EVBWgseXHEkSH9MoFunRji8uUXqKd9W3HtwY29odcxExTQGYFPbhdKJAV7ipR4h8Qn5uagSgh9rKXNkVQLjRADG",
+      "explorer": "https://explorer.solana.com/tx/5EVBWgseXHEkSH9MoFunRji8uUXqKd9W3HtwY29odcxExTQGYFPbhdKJAV7ipR4h8Qn5uagSgh9rKXNkVQLjRADG?cluster=devnet",
+      "trader": "EAgnDMT9r5TUP6G1M4jRFxf81cuwpnBF9J47ctfYJprF",
+      "direction": "a-to-b",
+      "input": "100000000",
+      "minimum": "98697357",
+      "before": {
+        "a": "499029154",
+        "b": "498470866"
+      },
+      "after": {
+        "a": "399029154",
+        "b": "598165166"
+      }
+    },
+    {
+      "signature": "2Wd73mmyrBuwj4McFR9MVmPKvAfg1GsoBcQL1UtvmNQkVFBpZYYydhRW2ZUz6gNwQs9CbZA2167pPRMVZSUBSvbw",
+      "explorer": "https://explorer.solana.com/tx/2Wd73mmyrBuwj4McFR9MVmPKvAfg1GsoBcQL1UtvmNQkVFBpZYYydhRW2ZUz6gNwQs9CbZA2167pPRMVZSUBSvbw?cluster=devnet",
+      "trader": "EAgnDMT9r5TUP6G1M4jRFxf81cuwpnBF9J47ctfYJprF",
+      "direction": "b-to-a",
+      "input": "100000000",
+      "minimum": "98807646",
+      "before": {
+        "a": "399029154",
+        "b": "598165166"
+      },
+      "after": {
+        "a": "498834858",
+        "b": "498165166"
+      }
+    }
+  ],
+  "week": 15,
+  "project": "Liquidity Vault",
+  "network": "devnet",
+  "tokenDecimals": 6,
+  "programId": "AQ1t23jJHzxzT1YR1n5ygPeamaEjg3kEYG7tyitDyapm",
+  "vault": "8BhjDWjuCJ1XbMKssyjx59B53rufTZh99PQpHziDhZjG",
+  "raydiumPool": "4tAPx2mdfGQCWmx3EV4qCkbWK52PbzWVNFpxLkfs25nP",
+  "rehearsal1": {
+    "date": "2026-11-30",
+    "status": "completed",
+    "functionalStepsPassed": 11,
+    "functionalStepsTotal": 11,
+    "frontendTransactionCount": 8,
+    "externalSwapCount": 4,
+    "totalTransactionCount": 12,
+    "timedRehearsal": false,
+    "frontendTransactions": [
+      {
+        "operation": "deposit",
+        "signature": "4JGCDmpN5SwbhSte5TpiL2xiFCSxbSvFg3QuEMkERatnjS64u11TcZQAecbEn6DGwVk8R5sXaSVs35VcgbkcUXiw",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/4JGCDmpN5SwbhSte5TpiL2xiFCSxbSvFg3QuEMkERatnjS64u11TcZQAecbEn6DGwVk8R5sXaSVs35VcgbkcUXiw?cluster=devnet"
+      },
+      {
+        "operation": "swap_a_to_b",
+        "signature": "43puFDFgAhxQqwunXD5GJHGveVXdK8VY1B2FAQCsCKYyQf4Ya7FtLBwmK5oEheoic2GoYQe43qSXXHrc3z1Yz3WJ",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/43puFDFgAhxQqwunXD5GJHGveVXdK8VY1B2FAQCsCKYyQf4Ya7FtLBwmK5oEheoic2GoYQe43qSXXHrc3z1Yz3WJ?cluster=devnet"
+      },
+      {
+        "operation": "open_position",
+        "signature": "4CNj7ZW56TdG7b7EJbk7ZmpZGLkWnP8f6JsHp4XM1xDShpmZahHdXdQbhmUzYCZe3tfqCha37559ydLP1f7o5FFb",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/4CNj7ZW56TdG7b7EJbk7ZmpZGLkWnP8f6JsHp4XM1xDShpmZahHdXdQbhmUzYCZe3tfqCha37559ydLP1f7o5FFb?cluster=devnet"
+      },
+      {
+        "operation": "collect_fees",
+        "signature": "v1LhT8zmGhKYW9rrBmM1GtkmFX8m74Af34YNenn5haXYh1hbPDB2sCnAAQqTzniR9hzerhhwQjiQKeLWXHDXDT6",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/v1LhT8zmGhKYW9rrBmM1GtkmFX8m74Af34YNenn5haXYh1hbPDB2sCnAAQqTzniR9hzerhhwQjiQKeLWXHDXDT6?cluster=devnet"
+      },
+      {
+        "operation": "close_position",
+        "signature": "51Nq5j3shHaRUtPWBaQqpREWB3aEmSLkocMyXcVhaHe5kj7gWwqC2MYTgLGz59LhRMRLsSkyHF4dSapmpYWjhPMn",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/51Nq5j3shHaRUtPWBaQqpREWB3aEmSLkocMyXcVhaHe5kj7gWwqC2MYTgLGz59LhRMRLsSkyHF4dSapmpYWjhPMn?cluster=devnet"
+      },
+      {
+        "operation": "reverse_swap_all",
+        "signature": "2Qye3zVCJ6yhLFcn7XHLej5AMsgaGeNNPLVBynpF1r8WFNB5hY7cXa9yxA9afd99BEiAs8sncvEXnFLcyTGegmjJ",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/2Qye3zVCJ6yhLFcn7XHLej5AMsgaGeNNPLVBynpF1r8WFNB5hY7cXa9yxA9afd99BEiAs8sncvEXnFLcyTGegmjJ?cluster=devnet"
+      },
+      {
+        "operation": "sync_vault",
+        "signature": "5hyC9tmeycVhwjMLxmwuSZ9HJZ66MrUi469QkNxgHcG9jrqJjpHXjpmEQ4b152J37cvMCeYh3wgeksiTE9UTxVLj",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/5hyC9tmeycVhwjMLxmwuSZ9HJZ66MrUi469QkNxgHcG9jrqJjpHXjpmEQ4b152J37cvMCeYh3wgeksiTE9UTxVLj?cluster=devnet"
+      },
+      {
+        "operation": "withdraw",
+        "signature": "319m4EdcyUQRcX4LS54eNibAeAZ96tkX6qcLUGpYWVZPFutcYjfUwfvwTVCMY2XK2up2xYHNpe4E3y14dGFLnvuM",
+        "status": "finalized",
+        "explorer": "https://explorer.solana.com/tx/319m4EdcyUQRcX4LS54eNibAeAZ96tkX6qcLUGpYWVZPFutcYjfUwfvwTVCMY2XK2up2xYHNpe4E3y14dGFLnvuM?cluster=devnet"
+      }
+    ],
+    "initialVaultState": {
+      "tokenA": "104859496",
+      "tokenB": "0",
+      "totalShares": "105013916"
+    },
+    "deposit": {
+      "amountA": "10000000",
+      "sharesMinted": "10014726",
+      "vaultTokenAAfter": "114859496",
+      "totalSharesAfter": "115028642"
+    },
+    "swap": {
+      "inputA": "10000000",
+      "receivedB": "9974547",
+      "minimumB": "9874801"
+    },
+    "position": {
+      "nftMint": "H4559MFTqqZGFk16ixemHczHgS4F1frSDX2veHuJpVRk",
+      "personalPosition": "8vi5ubdNWvTHZ9tjX2QvUDqFqainNk1TdjhvkLVnRSiE",
+      "tickLower": -1080,
+      "tickUpper": 960,
+      "allocatedA": "7797625",
+      "allocatedB": "8730036",
+      "nftOwnershipVerified": true,
+      "closed": true,
+      "nftAbsentAfterClose": true
+    },
+    "collectFees": {
+      "receivedA": "326",
+      "receivedB": "326"
+    },
+    "closePosition": {
+      "returnedA": "7797538",
+      "returnedB": "8730122",
+      "vaultTokenAAfter": "104859735",
+      "vaultTokenBAfter": "9974959"
+    },
+    "reverseSwap": {
+      "inputB": "9974959",
+      "receivedA": "9950462",
+      "vaultTokenAAfter": "114810197",
+      "vaultTokenBAfter": "0"
+    },
+    "strategyPerformance": {
+      "capitalBefore": "114859496",
+      "capitalAfter": "114810197",
+      "pnlTokenA": "-49299",
+      "roiPercent": -0.04292,
+      "includesSolNetworkFees": false
+    },
+    "syncVault": {
+      "totalTokens": "114810197",
+      "totalShares": "115028642",
+      "inMarket": false,
+      "needsSync": false,
+      "paused": false
+    },
+    "withdraw": {
+      "sharesBurned": "5000000",
+      "receivedA": "4990504"
+    },
+    "finalVaultState": {
+      "tokenA": "109819693",
+      "tokenB": "0",
+      "totalTokens": "109819693",
+      "totalShares": "110028642",
+      "inMarket": false,
+      "needsSync": false,
+      "paused": false,
+      "tickLower": 0,
+      "tickUpper": 0,
+      "adminSol": "6.717654591"
+    },
+    "finalUserState": {
+      "wallet": "CMUX46cLec7QUXgA62mTJrPiS8dM1LugTvy4TDX22h5J",
+      "tokenA": "89984050",
+      "tokenB": "100000000",
+      "shares": "10026173"
+    },
+    "limitations": [
+      "Strategy produced a small negative PnL.",
+      "SOL network fees are excluded from strategy PnL.",
+      "Live demonstration duration was not measured.",
+      "Devnet demonstration, not a production security audit."
+    ]
+  }
+}
