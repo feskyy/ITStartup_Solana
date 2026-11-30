@@ -22,6 +22,7 @@ interface Props {
   publicKey: PublicKey
   vault: VaultData
   onSuccess: () => Promise<void>
+  view?: 'swap' | 'recovery'
 }
 
 type Phase =
@@ -46,6 +47,7 @@ export default function AdminSwap({
   publicKey,
   vault,
   onSuccess,
+  view = 'swap',
 }: Props) {
   const [aToB, setAToB] = useState(true)
   const [amount, setAmount] = useState('')
@@ -248,18 +250,18 @@ export default function AdminSwap({
         <ArrowLeftRight size={22} />
 
         <div>
-          <h2>Swap Tokens</h2>
-          <p>Raydium CLMM</p>
+          <p className="section-kicker">Raydium CLMM</p>
+          <h2>{view === 'swap' ? 'Swap tokens' : 'Strategy recovery'}</h2>
         </div>
       </div>
 
-      {vault.inMarket && (
+      {view === 'swap' && vault.inMarket && (
         <p className="admin-warning">
           Close the LP position before swapping.
         </p>
       )}
 
-      {vault.needsSync && (
+      {view === 'swap' && vault.needsSync && (
         <p className="admin-warning">
           Reverse swap and synchronization required.
         </p>
@@ -269,6 +271,8 @@ export default function AdminSwap({
         className="admin-fieldset"
         disabled={busy}
       >
+        {view === 'swap' && (
+        <>
         <div className="admin-direction">
           <button
             type="button"
@@ -416,7 +420,11 @@ export default function AdminSwap({
             Execute Swap
           </button>
         </div>
+        </>
+        )}
 
+        {view === 'recovery' && (
+        <div className="recovery-actions">
         <div className="admin-divider" />
 
         <h3>Strategy Recovery</h3>
@@ -453,6 +461,8 @@ export default function AdminSwap({
           <RefreshCw size={16} />
           Sync Vault
         </button>
+        </div>
+        )}
       </fieldset>
 
       {phase === 'quoting' && (

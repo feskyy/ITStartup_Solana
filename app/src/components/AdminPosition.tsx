@@ -74,6 +74,7 @@ export default function AdminPosition({
 
   const [amountA, setAmountA] = useState('')
   const [amountB, setAmountB] = useState('')
+  const [openPositionForm, setOpenPositionForm] = useState(false)
 
   const [preview, setPreview] =
     useState<PositionPreview | null>(null)
@@ -292,6 +293,7 @@ export default function AdminPosition({
       if (nextAction === 'open') {
         setAmountA('')
         setAmountB('')
+        setOpenPositionForm(false)
       }
 
     } catch (err) {
@@ -457,13 +459,23 @@ export default function AdminPosition({
         {!vault.inMarket && (
           <>
             <div className="admin-divider" />
-
-            <h3>Open New Position</h3>
-
-            <p className="admin-description">
-              Set the price range and maximum
-              token amounts for the CLMM position.
-            </p>
+            {!openPositionForm ? (
+              <div className="position-empty-state">
+                <div className="position-empty-icon"><Layers size={24} /></div>
+                <div>
+                  <h3>No active liquidity position</h3>
+                  <p className="admin-description">Configure a Raydium CLMM range to put vault liquidity into the market.</p>
+                </div>
+                <button type="button" className="admin-full" disabled={openBlocked} onClick={() => setOpenPositionForm(true)}>
+                  <Plus size={17} />Open Position
+                </button>
+              </div>
+            ) : (
+            <>
+            <div className="position-form-heading">
+              <div><p className="section-kicker">New liquidity position</p><h3>Open Position</h3></div>
+              <button type="button" className="position-cancel" onClick={() => setOpenPositionForm(false)}>Cancel</button>
+            </div>
 
             <div className="position-range-grid">
               <div>
@@ -714,9 +726,13 @@ export default function AdminPosition({
               <Plus size={17} />
               Open Position
             </button>
+            </>
+            )}
           </>
         )}
 
+        {vault.inMarket && (
+        <>
         <div className="admin-divider" />
 
         <h3>Manage Position</h3>
@@ -745,6 +761,8 @@ export default function AdminPosition({
           <XCircle size={17} />
           Close Position
         </button>
+        </>
+        )}
       </fieldset>
 
       {phase === 'quoting' && (

@@ -31,6 +31,7 @@ interface Props {
   vault: VaultData
   user: UserData
   onSuccess: () => Promise<void>
+  initialMode?: 'deposit' | 'withdraw'
 }
 
 export default function VaultActions({
@@ -39,9 +40,10 @@ export default function VaultActions({
   vault,
   user,
   onSuccess,
+  initialMode = 'deposit',
 }: Props) {
   const [mode, setMode] =
-    useState<'deposit' | 'withdraw'>('deposit')
+    useState<'deposit' | 'withdraw'>(initialMode)
 
   const [amount, setAmount] = useState('')
 
@@ -148,7 +150,8 @@ export default function VaultActions({
 
   return (
     <section className="panel vault-actions">
-      <h2>Manage Vault</h2>
+      <p className="section-kicker">Vault transaction</p>
+      <h2>{mode === 'deposit' ? 'Deposit assets' : 'Withdraw assets'}</h2>
 
       <div className="action-tabs">
         <button

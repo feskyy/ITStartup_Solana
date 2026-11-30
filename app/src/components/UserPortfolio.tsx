@@ -15,13 +15,18 @@ export default function UserPortfolio({
   onRefresh,
 }: Props) {
   return (
-    <section>
+    <section className="portfolio-section panel">
       <div className="section-header">
-        <h2>My Portfolio</h2>
+        <div>
+          <p className="section-kicker">Connected wallet</p>
+          <h2>My Portfolio</h2>
+        </div>
 
         <button
+          className="refresh-button"
           onClick={onRefresh}
           disabled={loading}
+          type="button"
         >
           {loading ? 'Loading...' : 'Refresh'}
         </button>
